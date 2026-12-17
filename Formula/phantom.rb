@@ -17,23 +17,23 @@ class Phantom < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.13/phantom-aarch64-apple-darwin.tar.gz"
-      sha256 "408a705fb65831d831885b5f30df1ecafefb215f89a8e7a5d9922651827c4343"
+      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.24/phantom-aarch64-apple-darwin.tar.gz"
+      sha256 "da1c66bb60b37d79f4953629f4ca7eec31d8596121b0caeb8aebf89be714992f"
     end
     on_intel do
-      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.13/phantom-x86_64-apple-darwin.tar.gz"
-      sha256 "d7aea5c70c7021de1299c2324f42f3ba68fb2f5abf8b751ded6f71949dad181e"
+      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.24/phantom-x86_64-apple-darwin.tar.gz"
+      sha256 "d1db6c7b1f0291aae9bb2ac0f1643f299d3b5257c88d40b819a33ca7dc04fb00"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.13/phantom-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "73753b5109f5bf06a488c27bd5352236b3dd86f3debcfa3846c337cfc33cf680"
+      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.24/phantom-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "744c1cf760ae68eee8f9ae24f87651b639f9aa125ddbad9f1998ce7ae8d4dfcd"
     end
     on_intel do
-      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.13/phantom-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "309138371623160b0ff22afcccd5a1162e588fa1c1fef4d6454fb996353d5eec"
+      url "https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.24/phantom-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e19e68fdc67d4e03cf33dfc265ad87c9acf9962329088c5fa089104607bae307"
     end
   end
 
