@@ -19,19 +19,19 @@ jobs:
           - os: macos-15
             arch: arm64
             target: aarch64-apple-darwin
-            sha256: 408a705fb65831d831885b5f30df1ecafefb215f89a8e7a5d9922651827c4343
+            sha256: da1c66bb60b37d79f4953629f4ca7eec31d8596121b0caeb8aebf89be714992f
           - os: macos-15-intel
             arch: x86_64
             target: x86_64-apple-darwin
-            sha256: d7aea5c70c7021de1299c2324f42f3ba68fb2f5abf8b751ded6f71949dad181e
+            sha256: d1db6c7b1f0291aae9bb2ac0f1643f299d3b5257c88d40b819a33ca7dc04fb00
           - os: ubuntu-24.04
             arch: x86_64
             target: x86_64-unknown-linux-gnu
-            sha256: 309138371623160b0ff22afcccd5a1162e588fa1c1fef4d6454fb996353d5eec
+            sha256: e19e68fdc67d4e03cf33dfc265ad87c9acf9962329088c5fa089104607bae307
           - os: ubuntu-24.04-arm
             arch: aarch64
             target: aarch64-unknown-linux-gnu
-            sha256: 73753b5109f5bf06a488c27bd5352236b3dd86f3debcfa3846c337cfc33cf680
+            sha256: 744c1cf760ae68eee8f9ae24f87651b639f9aa125ddbad9f1998ce7ae8d4dfcd
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     env:
@@ -67,7 +67,7 @@ jobs:
           brew style "$(brew --repository ashlrai/phantom)/Formula/phantom.rb"
       - name: Verify selected release archive
         env:
-          EXPECTED_URL: https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.13/phantom-${{ matrix.target }}.tar.gz
+          EXPECTED_URL: https://github.com/ashlrai/phantom-secrets/releases/download/v0.8.24/phantom-${{ matrix.target }}.tar.gz
           EXPECTED_SHA256: ${{ matrix.sha256 }}
         shell: bash
         run: |
